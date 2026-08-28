@@ -1,0 +1,13 @@
+
+
+
+write a python program to find the median of two arrays
+Input the two arrays in json format and sort each of them
+Calculate trial median as the average of the medians of the two input arrays.
+Figure out how many total elements are <= than the trial median and how many are >=.
+If the numbers are 40 less and 60 greater for example, the difference is 20 elements so
+the new trial median will move up 10 locations.  Depending on the relative length of the two
+input arrays, that 10 location move will move up in each array proportional to their lengths.
+So for example if one array has length 10 and the other one length 20, move the index up 3
+in the shorter array and 7 in the longer one.  Average the numbers at those new index locations.
+Repeat until the # of elements <= and >= are the same.  Use binary search
